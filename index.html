@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>HB — Визитка</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      margin: 0;
+      background: #0f1720;
+      font-family: Arial, sans-serif;
+    }
+
+    .card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .avatar img {
+      width: 240px;
+      height: 240px;
+      object-fit: cover;
+      border-radius: 18px;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.6);
+    }
+
+    .label {
+      font-size: 48px;
+      font-weight: bold;
+      color: white;
+      letter-spacing: 4px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .label .heart {
+      color: #e63946;
+      font-size: 40px;
+      animation: pulse 1.5s infinite;
+    }
+
+    @keyframes pulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.2); }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <figure class="avatar">
+      <img src="photo.jpg" alt="Фото для открытки" />
+    </figure>
+    <h1 class="label">HB <span class="heart">❤</span></h1>
+  </div>
+</body>
+</html>
